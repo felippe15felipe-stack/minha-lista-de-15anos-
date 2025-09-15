@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Minha Lista dos Sonhos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>SARAH - 27 de setembro de 2025</h1>
+    <h2>Login Usuário</h2>
+    <input type="text" id="telefone" placeholder="Número de telefone">
+    <button onclick="loginUsuario()">Entrar</button>
+    <div style="margin-top:10px; font-size:0.9em;">
+      <span>Login Administrador</span>
+      <input type="password" id="adminSenha" placeholder="Senha">
+      <button onclick="loginAdmin()">Entrar</button>
+      <p id="loginError" style="color:red;"></p>
+    </div>
+  </div>
+
+<script src="usuario.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

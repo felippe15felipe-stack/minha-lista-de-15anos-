@@ -1,0 +1,66 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f9f5f0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+h1,h2,h3 { text-align:center; }
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(to bottom, #fff8dc, #f0f0f0);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: gold;
+  color: white;
+  font-weight:bold;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: silver;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.item, .admin-item, .escolhido-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  background: #fffbea;
+  position: relative;
+}
+
+.item::before {
+  content:'✨';
+  position:absolute;
+  left:5px;
+}
+
+.admin-panel {
+  border: 2px solid gold;
+  border-radius: 10px;
+  background: #fffaf0;
+}
